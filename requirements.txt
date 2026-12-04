@@ -4,4 +4,3 @@ flask
 psycopg
 psycopg_pool
 python-dateutil
-sentry-sdk
